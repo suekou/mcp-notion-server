@@ -62,5 +62,10 @@
     "vite": "5.4.21",
     "vite-plugin-singlefile": "2.3.0",
     "vitest": "3.0.9"
+  },
+  "pnpm": {
+    "overrides": {
+      "tinypool": "2.1.2"
+    }
   }
 }
